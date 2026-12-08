@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:12:42Z",
+  "generated_at": "2026-12-08T19:10:54Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 81.51647479158396,
+    "match_confidence_avg": 81.18469015795868,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -74,12 +74,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_2675c2812f77488a9dc6d56592655d86"
+        "ev_fd09bc488ecf4625a3ead6d33e8c99fa"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-07",
+      "primary_event_date": "2026-12-08",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
