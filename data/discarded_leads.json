@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:11:38Z",
+  "generated_at": "2026-12-10T19:13:00Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -74,12 +74,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_fdb0f0fca4fd44ba99fca9294ebfd5b0"
+        "ev_33a87e97daed455fa989f328c4e36a2b"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-09",
+      "primary_event_date": "2026-12-10",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
