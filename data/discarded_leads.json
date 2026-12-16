@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:11:55Z",
+  "generated_at": "2026-12-16T19:13:39Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 81.65671047391477,
+    "match_confidence_avg": 81.24602894458171,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -25,23 +25,23 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 1,
+  "lead_total": 4,
   "records": [
     {
-      "lead_id": "lead_536d8df326650b3f",
-      "primary_parcel_id": "DALL-ADDR-C324359E6E7D",
-      "display_address": "1501 E I 30 BLDG E UNIT 223, GARLAND, 75043",
+      "lead_id": "lead_02a02faf56b6db0f",
+      "primary_parcel_id": "DALL-ADDR-BA40F6522171",
+      "display_address": "5829 EAST UNIVERSITY BOULEVARD APT. A, DALLAS, 75206",
       "display_owner": "Unknown",
-      "display_score": 60,
-      "display_tier": "Workable",
+      "display_score": 65,
+      "display_tier": "Strong",
       "display_patterns": [
-        "tax"
+        "foreclosure"
       ],
       "stack_contrib_patterns": [
-        "tax"
+        "foreclosure"
       ],
       "display_pattern_set": [
-        "tax"
+        "foreclosure"
       ],
       "display_attributes": [],
       "display_deal_paths": [
@@ -64,8 +64,8 @@
       "stack_depth": 1,
       "score_reasons": [
         {
-          "factor": "base_TAX_FORECLOSURE_NOTICE",
-          "delta": 55
+          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
+          "delta": 60
         },
         {
           "factor": "recent_filing_within_30_days",
@@ -74,13 +74,13 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_9c3d47acaf414be7903c9b4fb8dd7d91"
+        "ev_c8f2910b857f409f8dcf9997403007a6"
       ],
       "primary_source_urls": [
-        "https://taxsales.lgbs.com/api/property_sales/1011232552/"
+        "https://dallas.tx.publicsearch.us/doc/334284115"
       ],
-      "primary_event_date": "2026-12-15",
-      "expected_sale_date": null,
+      "primary_event_date": "2026-11-19",
+      "expected_sale_date": "2027-01-05",
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
       "parcel_master_match_method": "no_match",
@@ -89,23 +89,222 @@
         "parcel_not_found_in_bcad"
       ],
       "display_stages": {
-        "tax": "sale_pending"
+        "foreclosure": "auction_scheduled"
+      },
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_839f99c6cec0766c",
+      "primary_parcel_id": "DALL-ADDR-48A4072FC4E3",
+      "display_address": "6017 SANDHURST LN UNIT #D, DALLAS, 75206",
+      "display_owner": "Unknown",
+      "display_score": 65,
+      "display_tier": "Strong",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "recent_filing_within_30_days",
+          "delta": 5
+        }
+      ],
+      "display_violations": [],
+      "evidence_ids": [
+        "ev_832ac4b238da4f5bbe6a2d186058c173"
+      ],
+      "primary_source_urls": [
+        "https://dallas.tx.publicsearch.us/doc/335365045"
+      ],
+      "primary_event_date": "2026-12-10",
+      "expected_sale_date": "2027-01-05",
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {
+        "foreclosure": "auction_scheduled"
+      },
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_8c253a9a26b0bede",
+      "primary_parcel_id": "DALL-ADDR-46D901C39958",
+      "display_address": "10606 SHADY TRL, STE 20, DALLAS, 75220",
+      "display_owner": "Unknown",
+      "display_score": 65,
+      "display_tier": "Strong",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "recent_filing_within_30_days",
+          "delta": 5
+        }
+      ],
+      "display_violations": [],
+      "evidence_ids": [
+        "ev_1bd4a93c56044c54a7baeb113b4156f3"
+      ],
+      "primary_source_urls": [
+        "https://dallas.tx.publicsearch.us/doc/335365061"
+      ],
+      "primary_event_date": "2026-12-10",
+      "expected_sale_date": "2027-01-05",
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {
+        "foreclosure": "auction_scheduled"
+      }
+    },
+    {
+      "lead_id": "lead_43ffa633c8713169",
+      "primary_parcel_id": "DALL-ADDR-0E0DCE676000",
+      "display_address": "982 S WEATHERRED DR BLDG E STE C, RICHARDSON, 75080",
+      "display_owner": "Unknown",
+      "display_score": 65,
+      "display_tier": "Strong",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "recent_filing_within_30_days",
+          "delta": 5
+        }
+      ],
+      "display_violations": [],
+      "evidence_ids": [
+        "ev_74880b8e467845cab1e8f65642b4c939"
+      ],
+      "primary_source_urls": [
+        "https://dallas.tx.publicsearch.us/doc/335571468"
+      ],
+      "primary_event_date": "2026-12-14",
+      "expected_sale_date": "2027-01-05",
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {
+        "foreclosure": "auction_scheduled"
       },
       "display_property_type": "condo",
       "display_property_type_basis": "address unit"
     }
   ],
   "pattern_counts": {
-    "tax": 1
+    "foreclosure": 4
   },
   "attribute_counts": {},
   "stack_depth_distribution": {
-    "1": 1
+    "1": 4
   },
   "score_tier_distribution": {
-    "Workable": 1
+    "Strong": 4
   },
   "deal_path_distribution": {
-    "wholesale": 1
+    "wholesale": 4
   }
 }
