@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:14:50Z",
+  "generated_at": "2026-12-22T20:21:37Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 80.76233183856502,
+    "match_confidence_avg": 80.94972067039106,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -25,75 +25,8 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 6,
+  "lead_total": 5,
   "records": [
-    {
-      "lead_id": "lead_02a02faf56b6db0f",
-      "primary_parcel_id": "DALL-ADDR-BA40F6522171",
-      "display_address": "5829 EAST UNIVERSITY BOULEVARD APT. A, DALLAS, 75206",
-      "display_owner": "Unknown",
-      "display_score": 65,
-      "display_tier": "Strong",
-      "display_patterns": [
-        "foreclosure"
-      ],
-      "stack_contrib_patterns": [
-        "foreclosure"
-      ],
-      "display_pattern_set": [
-        "foreclosure"
-      ],
-      "display_attributes": [],
-      "display_deal_paths": [
-        "wholesale"
-      ],
-      "display_deal_path_details": [
-        {
-          "path": "wholesale",
-          "confidence": "moderate",
-          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
-        }
-      ],
-      "display_title_complexity_tier": "None",
-      "display_lead_status": "REVIEW_REQUIRED",
-      "display_assessed_value": null,
-      "display_last_sale_price": null,
-      "display_last_sale_date": null,
-      "display_year_built": null,
-      "display_match_confidence": 0,
-      "stack_depth": 1,
-      "score_reasons": [
-        {
-          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
-          "delta": 60
-        },
-        {
-          "factor": "recent_filing_within_30_days",
-          "delta": 5
-        }
-      ],
-      "display_violations": [],
-      "evidence_ids": [
-        "ev_4df1e9866905466180c08b481192cf39"
-      ],
-      "primary_source_urls": [
-        "https://dallas.tx.publicsearch.us/doc/334284115"
-      ],
-      "primary_event_date": "2026-11-19",
-      "expected_sale_date": "2027-01-05",
-      "parcel_master_status": "no_bcad_match",
-      "parcel_master_status_note": "",
-      "parcel_master_match_method": "no_match",
-      "candidate_parcel_ids": [],
-      "review_flags": [
-        "parcel_not_found_in_bcad"
-      ],
-      "display_stages": {
-        "foreclosure": "auction_scheduled"
-      },
-      "display_property_type": "condo",
-      "display_property_type_basis": "address unit"
-    },
     {
       "lead_id": "lead_839f99c6cec0766c",
       "primary_parcel_id": "DALL-ADDR-48A4072FC4E3",
@@ -141,7 +74,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_49873f53be844c75a39879e99673ae2b"
+        "ev_7cd66d878eff48eda08e85387e67a3f5"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365045"
@@ -208,7 +141,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_8d5b372d4d244f00876af77e58ffc0c9"
+        "ev_8f6e70ca93204a699e5240f4b37cc319"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365061"
@@ -273,7 +206,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_96324c3afba7448897e2d2166759f85a"
+        "ev_b89db72a73ae45848ef25fabae9dfd7d"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335571468"
@@ -340,7 +273,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_95342ed8deec4db48ff93a752b69f6da"
+        "ev_e35553b3dd4f4aa39315781e2b5b03c9"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335605784"
@@ -407,12 +340,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f97ea06bb2b74eaf85dfc9b125bac21c"
+        "ev_e8a448c4e90e4cde8168f4c8af3f057b"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-18",
+      "primary_event_date": "2026-12-22",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
@@ -429,18 +362,18 @@
     }
   ],
   "pattern_counts": {
-    "foreclosure": 5,
+    "foreclosure": 4,
     "tax": 1
   },
   "attribute_counts": {},
   "stack_depth_distribution": {
-    "1": 6
+    "1": 5
   },
   "score_tier_distribution": {
-    "Strong": 5,
+    "Strong": 4,
     "Workable": 1
   },
   "deal_path_distribution": {
-    "wholesale": 6
+    "wholesale": 5
   }
 }
