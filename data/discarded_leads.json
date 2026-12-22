@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:21:37Z",
+  "generated_at": "2026-12-22T22:54:14Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 80.94972067039106,
+    "match_confidence_avg": 80.96301465457083,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -74,7 +74,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_7cd66d878eff48eda08e85387e67a3f5"
+        "ev_80893443a76643219ea423dd5d5a1e27"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365045"
@@ -141,7 +141,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_8f6e70ca93204a699e5240f4b37cc319"
+        "ev_c2f80c3a094a4b54bcb6e240a7c0b984"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365061"
@@ -206,7 +206,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b89db72a73ae45848ef25fabae9dfd7d"
+        "ev_6f377b2f062049c7baf0c709f660fd72"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335571468"
@@ -273,7 +273,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_e35553b3dd4f4aa39315781e2b5b03c9"
+        "ev_26a459da31a0431688b4e977162fa982"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335605784"
@@ -340,7 +340,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_e8a448c4e90e4cde8168f4c8af3f057b"
+        "ev_0f02d81d370648a0a7d15879b5ebe885"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
