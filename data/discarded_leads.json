@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:54:14Z",
+  "generated_at": "2026-12-23T19:14:33Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 80.96301465457083,
+    "match_confidence_avg": 80.92990978487161,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -25,7 +25,7 @@
     "live_verification_passed": false
   },
   "build_label_reason": "",
-  "lead_total": 5,
+  "lead_total": 6,
   "records": [
     {
       "lead_id": "lead_839f99c6cec0766c",
@@ -74,7 +74,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_80893443a76643219ea423dd5d5a1e27"
+        "ev_e1cce8d8de004680a13c6bf9b1a59897"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365045"
@@ -141,7 +141,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_c2f80c3a094a4b54bcb6e240a7c0b984"
+        "ev_591ea8d5480143848d972dae1138a1c8"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365061"
@@ -206,7 +206,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_6f377b2f062049c7baf0c709f660fd72"
+        "ev_af7418d88c124daba5247d5f04c194e4"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335571468"
@@ -273,13 +273,80 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_26a459da31a0431688b4e977162fa982"
+        "ev_4701cfad13c64222bd7b3b12e0119e60"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335605784"
       ],
       "primary_event_date": "2026-12-15",
       "expected_sale_date": "2027-01-05",
+      "parcel_master_status": "no_bcad_match",
+      "parcel_master_status_note": "",
+      "parcel_master_match_method": "no_match",
+      "candidate_parcel_ids": [],
+      "review_flags": [
+        "parcel_not_found_in_bcad"
+      ],
+      "display_stages": {
+        "foreclosure": "auction_scheduled"
+      },
+      "display_property_type": "condo",
+      "display_property_type_basis": "address unit"
+    },
+    {
+      "lead_id": "lead_b204fb60ac859a4b",
+      "primary_parcel_id": "DALL-ADDR-6AFDC417F119",
+      "display_address": "4837 CEDAR SPRINGS RD APT 319, DALLAS, 75219",
+      "display_owner": "Unknown",
+      "display_score": 65,
+      "display_tier": "Strong",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_title_complexity_tier": "None",
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "score_reasons": [
+        {
+          "factor": "base_NOTICE_OF_SUBSTITUTE_TRUSTEE_SALE",
+          "delta": 60
+        },
+        {
+          "factor": "recent_filing_within_30_days",
+          "delta": 5
+        }
+      ],
+      "display_violations": [],
+      "evidence_ids": [
+        "ev_e66e22464ac04c9393ec69340d5ac8ec"
+      ],
+      "primary_source_urls": [
+        "https://dallas.tx.publicsearch.us/doc/335690618"
+      ],
+      "primary_event_date": "2026-12-22",
+      "expected_sale_date": "2027-02-02",
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
       "parcel_master_match_method": "no_match",
@@ -340,12 +407,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_0f02d81d370648a0a7d15879b5ebe885"
+        "ev_a010f2f45d8041fa90b2adf09fb1bd70"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-22",
+      "primary_event_date": "2026-12-23",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
@@ -362,18 +429,18 @@
     }
   ],
   "pattern_counts": {
-    "foreclosure": 4,
+    "foreclosure": 5,
     "tax": 1
   },
   "attribute_counts": {},
   "stack_depth_distribution": {
-    "1": 5
+    "1": 6
   },
   "score_tier_distribution": {
-    "Strong": 4,
+    "Strong": 5,
     "Workable": 1
   },
   "deal_path_distribution": {
-    "wholesale": 5
+    "wholesale": 6
   }
 }
