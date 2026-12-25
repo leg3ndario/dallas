@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:13:56Z",
+  "generated_at": "2026-12-25T19:17:28Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -16,7 +16,7 @@
   "quality_metrics": {
     "source_verification_rate": 1.0,
     "field_completeness_rate": 1.0,
-    "match_confidence_avg": 80.85969738651994,
+    "match_confidence_avg": 80.90340514246004,
     "parser_confidence_avg": 100.0,
     "source_url_coverage": 1.0,
     "dedupe_ran": true,
@@ -74,7 +74,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_b1b9c329d0974bc38302bc8b0acbe444"
+        "ev_ddccdb6c3ee743d1aa4940e86727f9cd"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365045"
@@ -141,7 +141,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_7933ad655ebd4e81b7b0748e4e713e04"
+        "ev_c45f7cb62a5f452cab56f5be8614a8ad"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365061"
@@ -206,7 +206,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_d9de1020ecb14bb6b0beb9bc46112bcb"
+        "ev_61b9896381384ceab2aaa37917855d84"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335571468"
@@ -273,7 +273,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_0d02000398944cea83bdecd6bbd6f255"
+        "ev_ad234773addd4898bdb0530f5bf6ec89"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335605784"
@@ -340,7 +340,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_f5ec76519f19405a841fa3bfeed2fb85"
+        "ev_ac0ee1d7d8d54f6d8278a48149b243c3"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335690618"
@@ -407,12 +407,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_993d6a595540409ab4169e444f2d030e"
+        "ev_b9ab0bb885e6481ca6a79658c1f1ef24"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-24",
+      "primary_event_date": "2026-12-25",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
