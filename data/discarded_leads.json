@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:15:43Z",
+  "generated_at": "2026-12-29T19:15:56Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Dallas",
@@ -74,7 +74,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_0a79938b591f4777ae619b5f210fc082"
+        "ev_c459c29b73274543ab0694d8674ea1ed"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365045"
@@ -141,7 +141,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_dddf6c7f76184fd684fd07406b591219"
+        "ev_33030942112a43ef89f8c035c9febd3f"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335365061"
@@ -206,7 +206,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_2340df19f7d046d8a8bec32b19ff1ed3"
+        "ev_71c6694e44d445d4b63bf4814f0d5a12"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335571468"
@@ -273,7 +273,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_a8404e6f5c194b00b0a82ee8db6a2402"
+        "ev_577aca1022414db7a01c1a154d62e225"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335605784"
@@ -340,7 +340,7 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_ebebbb8bf0694d5ab5c08bfa6205f229"
+        "ev_fb46a7e9ecd444e3aee969647906fe8c"
       ],
       "primary_source_urls": [
         "https://dallas.tx.publicsearch.us/doc/335690618"
@@ -407,12 +407,12 @@
       ],
       "display_violations": [],
       "evidence_ids": [
-        "ev_56cc1567beca45c0b7cfea08b0ca8977"
+        "ev_a2ceb5bce00f432cb61ed091eafec626"
       ],
       "primary_source_urls": [
         "https://taxsales.lgbs.com/api/property_sales/1011232552/"
       ],
-      "primary_event_date": "2026-12-28",
+      "primary_event_date": "2026-12-29",
       "expected_sale_date": null,
       "parcel_master_status": "no_bcad_match",
       "parcel_master_status_note": "",
